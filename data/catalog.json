@@ -54,6 +54,11 @@
    "key": "boxes",
    "name": "Jewellery Boxes",
    "group": "accessories"
+  },
+  {
+   "key": "winterWear",
+   "name": "Winter Wear",
+   "group": "clothing"
   }
  ],
  "products": [
