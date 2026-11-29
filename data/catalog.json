@@ -63,6 +63,35 @@
  ],
  "products": [
   {
+   "id": 19,
+   "name": "Kashmiri Embroidered Velvet Winter Jacket (Camel Brown)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Camel Brown",
+     "sw": "#b08850",
+     "imgs": [
+      "p19_mx1xrmlnutcb",
+      "p19_mx1xs83zhmbf",
+      "p19_mx1xsfe3gvg3",
+      "p19_mx1xsjt96eim"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Stay warm in style with this Kashmiri embroidered velvet winter jacket. Crafted in rich camel brown velvet, it features traditional aari chain-stitch embroidery with bright lime-yellow and orange floral motifs, navy blue vines and maroon leaf details.\n\n• Fabric: Velvet\n• Work: Kashmiri aari embroidery\n• Collar neck, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a turtleneck and jeans for a classy winter look\n\nCare: Dry clean only."
+  },
+  {
    "id": 18,
    "name": "Hand Embroidered Salsa Kurta Palazzo Set with Dupatta",
    "cat": "kurtas",
