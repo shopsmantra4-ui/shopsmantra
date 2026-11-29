@@ -63,6 +63,35 @@
  ],
  "products": [
   {
+   "id": 20,
+   "name": "Kashmiri Embroidered Velvet Winter Jacket (Plum Purple)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Plum Purple",
+     "sw": "#7a2e5c",
+     "imgs": [
+      "p20_mx1y55ulkc8s",
+      "p20_mx1y5cnpgqwi",
+      "p20_mx1y5jzowapb",
+      "p20_mx1y5ozvlkst"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Add a pop of colour to your winter wardrobe with this Kashmiri embroidered velvet jacket. Made in rich plum purple velvet, it features traditional aari chain-stitch embroidery with bold teal blue blooms, soft pink and cream daisies, olive green vines and pink paisley details.\n\n• Fabric: Velvet\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
    "id": 19,
    "name": "Kashmiri Embroidered Velvet Winter Jacket (Camel Brown)",
    "cat": "winterWear",
