@@ -63,6 +63,188 @@
  ],
  "products": [
   {
+   "id": 35,
+   "name": "Kashmiri Embroidered Winter Jacket (Off-White Green)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Off-White Green",
+     "sw": "#e9eadf",
+     "imgs": [
+      "p35_mxnrb0w6j40u"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a off-white base, it features traditional aari chain-stitch embroidery with bright green and charcoal grey floral vines and leafy borders.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 34,
+   "name": "Kashmiri Embroidered Winter Jacket (Camel Tan)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Camel Tan",
+     "sw": "#c49a6c",
+     "imgs": [
+      "p34_mxnrau3jm61g"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a camel tan base, it features traditional aari chain-stitch embroidery with blush pink hearts and blooms, maroon vines and teal leaf details.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 33,
+   "name": "Kashmiri Embroidered Winter Jacket (Midnight Black)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Midnight Black",
+     "sw": "#1e1e24",
+     "imgs": [
+      "p33_mxnranri5vb9"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a midnight black base, it features traditional aari chain-stitch embroidery with royal blue leaf vines with hot pink and peach polka blooms.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 32,
+   "name": "Evil Eye Embroidered Winter Jacket (Ivory White)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Ivory White",
+     "sw": "#f2efe6",
+     "imgs": [
+      "p32_mxnrahrusous"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Make a bold style statement with this evil eye embroidered winter jacket. Made in a ivory white base, it features hand embroidery with navy, green and red evil eye motifs with royal blue sunray stripes.\n\n• Fabric: Textured woven fabric\n• Work: Hand embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 31,
+   "name": "Evil Eye Embroidered Winter Jacket (Crimson Red)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Crimson Red",
+     "sw": "#b3191f",
+     "imgs": [
+      "p31_mxnrabmsdq1l"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Make a bold style statement with this evil eye embroidered winter jacket. Made in a crimson red base, it features hand embroidery with cream and brown evil eye motifs with fine black sunray stripes.\n\n• Fabric: Textured woven fabric\n• Work: Hand embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 30,
+   "name": "Kashmiri Embroidered Winter Jacket (Ash Grey)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Ash Grey",
+     "sw": "#b4b6bb",
+     "imgs": [
+      "p30_mxnra4xuw5cl"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a ash grey base, it features traditional aari chain-stitch embroidery with olive green and orange swirling scroll patterns with coral borders.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 29,
+   "name": "Kashmiri Embroidered Winter Jacket (Taupe Beige)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Taupe Beige",
+     "sw": "#b8aa98",
+     "imgs": [
+      "p29_mxnr9yvy5b2k"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a taupe beige base, it features traditional aari chain-stitch embroidery with red flowers, navy blue leaf sprays and maroon and mustard motifs.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
    "id": 28,
    "name": "Evil Eye Embroidered Winter Jacket (Charcoal Black)",
    "cat": "winterWear",
