@@ -63,6 +63,34 @@
  ],
  "products": [
   {
+   "id": 22,
+   "name": "Kashmiri Embroidered Winter Jacket (Mint Green)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Mint Green",
+     "sw": "#9fc9a8",
+     "imgs": [
+      "p22_mxnqufhc0lir",
+      "p22_mxnqupzss78j",
+      "p22_mxnqv44l37dv"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a fresh mint green base, it features traditional aari chain-stitch embroidery with rust-orange flower medallions, royal blue and red discs and brown vine borders.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
    "id": 21,
    "name": "Kashmiri Embroidered Winter Jacket (Stone Grey)",
    "cat": "winterWear",
