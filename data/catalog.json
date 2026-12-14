@@ -63,6 +63,162 @@
  ],
  "products": [
   {
+   "id": 41,
+   "name": "Evil Eye Embroidered Winter Jacket (Chocolate Brown)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Chocolate Brown",
+     "sw": "#6b4430",
+     "imgs": [
+      "p41_mxnrclojszye"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Make a bold style statement with this evil eye embroidered winter jacket. Made in a chocolate brown base, it features hand embroidery with cream and black evil eye motifs with pink outlines and olive sunray stripes.\n\n• Fabric: Textured woven fabric\n• Work: Hand embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 40,
+   "name": "Kashmiri Embroidered Winter Jacket (Black Pink)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Black Pink",
+     "sw": "#1b1b1b",
+     "imgs": [
+      "p40_mxnrcek39hu9"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a jet black base, it features traditional aari chain-stitch embroidery with hot pink paisleys and leaves with cream flower medallions.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 39,
+   "name": "Kashmiri Embroidered Winter Jacket (Sand Beige)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Sand Beige",
+     "sw": "#d2b48c",
+     "imgs": [
+      "p39_mxnrc89qd0wh"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a sand beige base, it features traditional aari chain-stitch embroidery with blue, orange and green folk flowers, maroon crosses and sky-blue leaf motifs.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 38,
+   "name": "Kashmiri Embroidered Winter Jacket (Navy Gold)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Navy Gold",
+     "sw": "#1f2a4a",
+     "imgs": [
+      "p38_mxnrc2gp5mkj"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a deep navy base, it features traditional aari chain-stitch embroidery with golden mustard scrolls, diamonds and leaf motifs.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 37,
+   "name": "Kashmiri Embroidered Winter Jacket (Cream Olive)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Cream Olive",
+     "sw": "#e8ddd3",
+     "imgs": [
+      "p37_mxnrbwf1oex3"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a soft cream base, it features traditional aari chain-stitch embroidery with olive green swirling scroll and leaf patterns.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
+   "id": 36,
+   "name": "Kashmiri Embroidered Winter Jacket (Mustard Yellow)",
+   "cat": "winterWear",
+   "price": 2499,
+   "mrp": 4499,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "tags": [
+    "New"
+   ],
+   "variants": [
+    {
+     "label": "Mustard Yellow",
+     "sw": "#d6a128",
+     "imgs": [
+      "p36_mxnrbqba43gd"
+     ]
+    }
+   ],
+   "specs": [],
+   "desc": "Bring folk-art charm to your winter wardrobe with this Kashmiri embroidered jacket. Made in a mustard yellow base, it features traditional aari chain-stitch embroidery with white daisies, dark green leaves and black outline work.\n\n• Fabric: Textured woven fabric\n• Work: Kashmiri aari embroidery\n• Mandarin band collar, full sleeves, front open\n• Perfect for winter outings, festive evenings and travel\n• Pair it with a black turtleneck and jeans for a chic winter look\n\nCare: Dry clean only."
+  },
+  {
    "id": 35,
    "name": "Kashmiri Embroidered Winter Jacket (Off-White Green)",
    "cat": "winterWear",
